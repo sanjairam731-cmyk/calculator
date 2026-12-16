@@ -1,0 +1,79 @@
+.ans{
+    border: none;
+    border-radius: 10px;
+    width:400px;
+    height:50px;
+    padding:10px;
+    color: white;
+    background-color: black;
+    font-size: 30px;
+    text-align: right;
+ align-items: center;
+   justify-content: center;
+  
+}
+
+   body {
+    background-color:orange;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+.boxes{
+    display:grid;
+    grid-template-columns: repeat(4,75px);
+    gap:30px;
+    justify-content: center;
+    background-color:rgb(60, 57, 57);
+    padding-top: 10px;
+    padding-bottom: 20px;
+    border-radius: 20px;
+    
+
+}
+
+.box{
+    color:white;
+    width: 75px;
+    height:75px;
+    border-radius: 50%;
+    background-color:black;
+    cursor: pointer;
+    transition: 0.2s;
+    font-size: 20px;
+    
+
+}
+.box:hover{
+    background-color:gray;
+}
+#box1 ,#box5,#box13,#box9{
+    background-color: orange;
+    font-size: 50px;
+    
+}
+
+.remove{
+    color:white;
+    background-color: red;
+    width: 75px;
+    height:75px;
+    border-radius: 50%;
+    
+    
+    font-size: 20px;
+
+}
+.main{
+    border: 5px ,solid black;
+    border-radius: 20px;
+    display:grid;
+    grid-template-rows: auto 1fr;
+    gap:15px;
+    padding:20px;
+}
